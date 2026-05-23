@@ -1,0 +1,6 @@
+{
+  "name": "Personal Productivity Dashboard",
+  "description": "A premium, cinematic, ultra-modern personal dashboard and AI-powered productivity operating system customized for creators, video editors, and students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
